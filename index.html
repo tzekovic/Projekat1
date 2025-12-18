@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Fontovi-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet" />
+
+    <!-- CSS-->
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <title>Document</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="header__inner">
+                <a class="brand">
+                    <span class="brand__mark">T</span>
+                    <span class="brand__text">Tarik</span>
+                </a>
+                <!-- CSS-only mobilni meni: checkbox + label -->
+                <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+                <label class="nav-toggle__btn" for="nav-toggle">
+                    <span class="nav-toggle__lines" aria-hidden="true"></span>
+                </label>
+
+
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a class="nav__link" href="./index.html">Početna</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./about.html">O meni</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./projects.html">Projekti</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./blog.html">Blog</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./gallery.html">Galerija</a></li>
+                        <li class="nav__item"><a class="nav__link nav__link--cta" href="./contact.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section class="section hero">
+            <div class="container">
+                <div class="hero__inner">
+                    <div class="hero__content">
+                        <p class="eyebrow">JUNIOR DEVELOPER</p>
+                        <h1 class="hero__title">Tarik Zekovic</h1>
+                        <p class="hero__subtitle">Student sam Computer Science na PMF-u u Sarajevu. 
+    Zanimaju me programiranje, tehnologija i lični razvoj.</p>
+
+                        <div class="hero__actions">
+                            <a class="btn btn__primary">Saznaj više</a>
+                            <a class="btn btn__ghost">Pogledaj projekte</a>
+                        </div>
+
+                        <div class="hero__badges">
+                            <span class="badge">Computer Science</span>
+                            <span class="badge">Web Development</span>
+                        </div>
+                    </div>
+                    <div class="hero__visual">
+                        
+                        <div class="hero__card"><img src="./assets/img/Ja1.jpg" alt=""></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container content">
+                <div class="section__head">
+                    <h2 class="section__title">O meni</h2>
+                    <p class="section__desc">Kratko o meni i onome čime se bavim.</p>
+                </div>
+
+                <div class="split">
+                    <div class="split__media">
+                        <div class="media media--placeholder"><img src="./assets/img/Ja22.jpg" alt=""></div>
+                    </div>
+                    <div class="split__text">
+                        <p>    Zovem se Tarik Zekovic i student sam Prirodno-matematičkog fakulteta u Sarajevu, 
+    odsjek Computer Science. Ambiciozan sam i konstantno radim na unapređenju 
+    svojih znanja, ne samo u programiranju već i u drugim segmentima života.</p>
+                        <ul class="checklist">
+                            <li>Ozbiljan i odgovoran pristup učenju i radu</li>
+                            <li>Interesovanje za tehnologiju i savremene IT trendove</li>
+                            <li>Navika stalnog ličnog i profesionalnog razvoja</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREVIEW: Vještine -->
+        <section class="section section--muted" aria-label="Vještine preview">
+            <div class="container content">
+                <div class="section__head">
+                    <h2 class="section__title">Vještine</h2>
+                    <p class="section__desc">Vizualno (grid + progress bar).</p>
+                </div>
+
+                <div class="grid grid--3">
+                    <!-- kartice vještina -->
+                    <article class="card skill">
+                        <div class="skill__head">
+                            <span class="skill__icon" aria-hidden="true"></span>
+                            <h3 class="card__title">HTML & CSS</h3>
+                        </div>
+
+                        
+                        <div class="progress" aria-label="Nivo vještine">
+                            <span class="progress__bar" style="--p: 70%"></span>
+                        </div>
+
+                        <p class="card__text"> Izrada responzivnih web stranica uz fokus na strukturu, layout i dizajn.</p>
+                    </article>
+
+                    <article class="card skill">
+                        <div class="skill__head">
+                            <span class="skill__icon" aria-hidden="true"></span>
+                            <h3 class="card__title">JavaScript (osnove)</h3>
+                        </div>
+                        <div class="progress">
+                            <span class="progress__bar" style="--p: 55%"></span>
+                        </div>
+
+                        <p class="card__text"> Razumijevanje osnovne logike, rada sa DOM-om i jednostavnih skripti.</p>
+                    </article>
+
+                    <article class="card skill">
+                        <div class="skill__head">
+                            <span class="skill__icon" aria-hidden="true"></span>
+                            <h3 class="card__title">Učenje i istraživanje</h3>
+                        </div>
+                        <div class="progress">
+                            <span class="progress__bar" style="--p: 80%"></span>
+                        </div>
+
+                        <p class="card__text">  Brzo usvajanje novih koncepata kroz samostalan rad, čitanje i praksu.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREVIEW: Projekti -->
+        <section class="section" aria-label="Projekti preview">
+            <div class="container content">
+                <div class="section__head">
+                    <h2 class="section__title">Projekti</h2>
+                    <p class="section__desc">
+                        Moj požrtvovani rad!!
+                    </p>
+                </div>
+
+                <div class="grid grid--2">
+                    <article class="card project">
+                        <div class="project__media media media--placeholder"><img src="./assets/img/projekat1.jpg" alt=""></div>
+                        <div class="project__body">
+                            <h3 class="card__title">Studentski web projekat</h3>
+                            <p class="card__text">Jednostavna web stranica rađena u HTML-u i CSS-u kao dio fakultetskih vježbi.</p>
+                            <!-- HOVER na linku -->
+                            <a class="link" href="projects.html#project-1">Detaljnije</a>
+                        </div>
+                    </article>
+
+                    <article class="card project">
+                        <div class="project__media media media--placeholder"><img src="./assets/img/projekat2.png" alt=""></div>
+                        <div class="project__body">
+                            <h3 class="card__title">Lični mini projekti</h3>
+                            <p class="card__text">Manji projekti i zadaci kroz koje vježbam dizajn, layout i osnovnu logiku.</p>
+
+                            <a class="link" href="projects.html#project-2">Detaljnije</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREVIEW: Blog -->
+        <section class="section section--muted" aria-label="Blog preview">
+            <div class="container content">
+                <div class="section__head">
+                    <h2 class="section__title">Blog / Novosti</h2>
+                    <p class="section__desc">Min. 3 članka.</p>
+                </div>
+
+                <div class="grid grid--3">
+                    <article class="card post">
+                        <p class="post__meta">>Mart 2025 • Studiranje</p>
+                        <h3 class="card__title">Kako izgleda studij Computer Science</h3>
+                        <p class="card__text"> Kratak osvrt na iskustvo studiranja i organizaciju obaveza.</p>
+                        <a class="link" href="blog.html#post-1">Pročitaj</a>
+                    </article>
+
+                    <article class="card post">
+                        <p class="post__meta">April 2025 • Programiranje</p>
+                        <h3 class="card__title">Zašto učim web development</h3>
+                        <p class="card__text">Razlozi zbog kojih sam se odlučio fokusirati na web tehnologije.</p>
+                        <a class="link" href="blog.html#post-2">Pročitaj</a>
+                    </article>
+
+                    <article class="card post">
+                        <p class="post__meta">Maj 2025 • Lični razvoj</p>
+                        <h3 class="card__title">Važnost discipline i kontinuiteta</h3>
+                        <p class="card__text"> Zašto smatram da su navike i disciplina ključ dugoročnog uspjeha.</p>
+                        <a class="link" href="blog.html#post-3">Pročitaj</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PREVIEW: Galerija -->
+        <section class="section" aria-label="Galerija preview">
+            <div class="container content">
+                <div class="section__head">
+                    <h2 class="section__title">Galerija</h2>
+                    <p class="section__desc">Slike ili video embed.</p>
+                </div>
+
+                <div class="grid grid--4 gallery">
+                    <a class="gallery__item media media--placeholder" href="./gallery.html" aria-label="Galerija item 1"><img src="assets/img/landscape.jpg" alt=""></a>
+                    <a class="gallery__item media media--placeholder" href="./gallery.html" aria-label="Galerija item 2"><img src="./assets/img/landscape2.jpg" alt=""></a>
+                    <a class="gallery__item media media--placeholder" href="./gallery.html" aria-label="Galerija item 3"><img src="./assets/img/landscape5.jpg" alt=""></a>
+                    <a class="gallery__item media media--placeholder" href="./gallery.html" aria-label="Galerija item 4"><img src="./assets/img/Ja3.jpg" alt=""></a>
+                </div>
+
+                
+                <div class="video">
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA ka kontaktu -->
+        <section class="section section--cta" aria-label="Kontakt poziv">
+            <div class="container content cta">
+                <h2 class="cta__title">Imate pitanje ili želite saradnju?</h2>
+                <p class="cta__text">Slobodno me kontaktirajte – rado ću odgovoriti.</p>
+                <a class="btn btn__primary" href="contact.html">Kontakt</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <p class="footer__copy">
+                © <span class="year">2025</span> Tarik Zekovic. Sva prava zadržana.
+            </p>
+
+            <ul class="social" aria-label="Društvene mreže">
+                <!-- Simbolički linkovi -->
+                <li><a class="social__link" href="https://github.com/tzekovic">GH</a></li>
+                <li><a class="social__link" href="https://www.linkedin.com/in/tarik-zekovic-6a6594280/">IN</a></li>
+                <li>
+                    <a class="social__link" href="https://www.instagram.com/tzekovic/">IG</a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>

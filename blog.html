@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="bs">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio | Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="header__inner">
+                <a class="brand">
+                    <span class="brand__mark"></span>
+                    <span class="brand__text">Tarik</span>
+                </a>
+
+                <!-- CSS-only mobilni meni: checkbox + label -->
+                <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+                <label class="nav-toggle__btn" for="nav-toggle">
+                    <span class="nav-toggle__lines" aria-hidden="true"></span>
+                </label>
+
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a class="nav__link" href="./index.html">Početna</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./about.html">O meni</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./projects.html">Projekti</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./blog.html">Blog</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./gallery.html">Galerija</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./contact.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section class="section page-head">
+            <div class="container content">
+                <h1 class="page-title">Blog / Novosti</h1>
+                <p class="page-subtitle">Tri kratka članka.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container content">
+                <div class="grid grid--2">
+                    <article id="post-1" class="card post post--full">
+                        <p class="post__meta">Mart 2025 • Studiranje</p>
+                        <h2 class="card__title">Kako izgleda studij Computer Science</h2>
+                        <p class="card__text">Studij Computer Science je zahtjevan, ali veoma zanimljiv. Obuhvata teoriju i praksu, od programiranja i algoritama do matematike i logičkog razmišljanja. Potrebna je dobra organizacija vremena, jer gradivo često traži samostalan rad i dodatno učenje van predavanja. Upravo taj izazov čini studij dinamičnim i motiviše me da stalno napredujem.</p>
+                    </article>
+
+                    <article id="post-2" class="card post post--full">
+                        <p class="post__meta">April 2025 • Programiranje</p>
+                        <h2 class="card__title">Zašto učim web development</h2>
+                        <p class="card__text">Web development učim jer mi omogućava da brzo vidim rezultate svog rada. Kroz izradu web stranica i aplikacija povezujem logiku, dizajn i funkcionalnost u jednu cjelinu. Smatram da su web tehnologije veoma zastupljene i praktične, te predstavljaju dobru osnovu za dalje usavršavanje i profesionalni razvoj.</p>
+                    </article>
+
+                    <article id="post-3" class="card post post--full">
+                        <p class="post__meta">Maj 2025 • Lični razvoj</p>
+                        <h2 class="card__title">Važnost discipline i kontinuiteta</h2>
+                        <p class="card__text">Disciplinu i kontinuitet smatram ključnim faktorima svakog uspjeha. Redovan rad, čak i u manjim koracima, donosi bolje rezultate nego povremeni intenzivan trud. Kroz studij i lične projekte naučio sam da je važno biti dosljedan, strpljiv i ne odustajati kada naiđu prepreke.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <p class="footer__copy">
+                © <span class="year">2025</span> Tarik Zekovic. Sva prava zadržana.
+            </p>
+
+            <ul class="social" aria-label="Društvene mreže">
+                <!-- Simbolički linkovi -->
+                <li><a class="social__link" href="#" aria-label="GitHub">GH</a></li>
+                <li><a class="social__link" href="#" aria-label="LinkedIn">IN</a></li>
+                <li><a class="social__link" href="#" aria-label="Instagram">IG</a></li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>

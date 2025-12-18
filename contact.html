@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="bs">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio | Kontakt</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="header__inner">
+                <a class="brand">
+                    <span class="brand__mark"></span>
+                    <span class="brand__text">Tarik</span>
+                </a>
+                
+                <!-- CSS-only mobilni meni: checkbox + label -->
+                <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+                <label class="nav-toggle__btn" for="nav-toggle">
+                    <span class="nav-toggle__lines" aria-hidden="true"></span>
+                </label>
+
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a class="nav__link" href="./index.html">Početna</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./about.html">O meni</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./projects.html">Projekti</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./blog.html">Blog</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./gallery.html">Galerija</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./contact.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="site-main">
+        <section class="section page-head">
+            <div class="container content">
+                <h1 class="page-title">Kontakt</h1>
+                <p class="page-subtitle">Imate pitanje ili želite saradnju?</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container content">
+                <div class="grid grid--2">
+                    <article class="card">
+                        <h2 class="card__title">Podaci</h2>
+                        <ul class="list">
+                            <li>Email: tarikzekovic@gmail.com</li>
+                            <li>Telefon: +555 333</li>
+                            <li>Lokacija: Tomislav Grad</li>
+                        </ul>
+                    </article>
+
+                    <form class="card form">
+                        <h2 class="card__title">Pošalji poruku</h2>
+
+                        <label class="field">
+                            <span class="field__label">Ime</span>
+                            <input class="field__input" placeholder="Unesi ime" required/>
+                        </label>
+
+                        <label class="field">
+                            <span class="field__label">Email</span>
+                            <input class="field__input" placeholder="Unesi email" required />
+                        </label>
+
+                        <label class="field">
+                            <span class="field__label">Poruka</span>
+                            <textarea class="field__input field__input--textarea" placeholder="Unesi poruku" required></textarea>
+                        </label>
+
+                        
+                        <button class="btn btn__primary" type="submit">Pošalji</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <p class="footer__copy">
+                © <span class="year">2025</span> Tarik Zekovic. Sva prava zadržana.
+            </p>
+
+            <ul class="social" aria-label="Društvene mreže">
+                <li><a class="social__link" href="https://github.com/tzekovic">GH</a></li>
+                <li><a class="social__link" href="https://www.linkedin.com/in/tarik-zekovic-6a6594280/">IN</a></li>
+                <li>
+                    <a class="social__link" href="https://www.instagram.com/tzekovic/">IG</a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+
+</html>

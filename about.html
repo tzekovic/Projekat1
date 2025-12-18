@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="bs">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio | O meni</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+     <header class="site-header">
+        <div class="container">
+            <div class="header__inner">
+                <a class="brand">
+                    <span class="brand__mark"></span>
+                    <span class="brand__text">Tarik</span>
+                </a>
+                
+                <!-- CSS-only mobilni meni: checkbox + label -->
+                <input class="nav-toggle" type="checkbox" id="nav-toggle" />
+                <label class="nav-toggle__btn" for="nav-toggle">
+                    <span class="nav-toggle__lines" aria-hidden="true"></span>
+                </label>
+
+                <nav class="nav">
+                    <ul class="nav__list">
+                        <li class="nav__item"><a class="nav__link" href="./index.html">Početna</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./about.html">O meni</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./projects.html">Projekti</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./blog.html">Blog</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./gallery.html">Galerija</a></li>
+                        <li class="nav__item"><a class="nav__link" href="./contact.html">Kontakt</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+
+    <main class="site-main">
+        <section class="section page-head">
+            <div class="container content">
+                <h1 class="page-title">O meni</h1>
+                <p class="page-subtitle">Kratki pregled mog obrazovanja, interesovanja i ciljeva.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container content">
+                <div class="split">
+                    <div class="split__media">
+                        <div class="media about__media"><img src="./assets/img/Ja3.jpg" alt=""></div>
+                    </div>
+                    <div class="split__text">
+                        <h2 class="section__title">Ko sam ja</h2>
+                        <p>Zovem se Tarik Zekovic i student sam Computer Science na Prirodno-matematičkom
+    fakultetu u Sarajevu. Programiranje i tehnologija su oblasti koje me iskreno
+    zanimaju, a kroz studij nastojim razviti analitičko razmišljanje i praktične vještine.
+    Smatram sebe ambicioznom osobom koja želi napredovati ne samo u struci, već i
+    kroz lični razvoj, disciplinu i kontinuirano učenje.</p>
+
+                        <h3 class="section__mini">Usluge / Ciljevi</h3>
+                        <div class="grid grid--2">
+                            <article class="card">
+                                <h4 class="card__title">Web development</h4>
+                                <p class="card__text">Izrada jednostavnih i preglednih web stranica uz fokus na strukturu,
+    responzivnost i čitljiv dizajn.</p>
+                            </article>
+                            <article class="card">
+                                <h4 class="card__title">Lični razvoj i učenje</h4>
+                                <p class="card__text">Konstantno unapređivanje znanja kroz samostalan rad, čitanje i praktične projekte,
+    s ciljem dugoročnog profesionalnog napretka.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+        <section class="section section--muted">
+            <div class="container content">
+                <h2 class="section__title">Šta me ističe</h2>
+                <div class="grid grid--3">
+                    <article class="card">
+                        <h3 class="card__title">Ambicija i motivacija</h3>
+                        <p class="card__text">Jasna želja za napretkom i spremnost da uložim vrijeme i trud u ostvarenje ciljeva.</p>
+                    </article>
+                    <article class="card">
+                        <h3 class="card__title">Disciplinovan pristup</h3>
+                        <p class="card__text">Navika redovnog rada i učenja, bez oslanjanja na kratkoročna rješenja.</p>
+                    </article>
+                    <article class="card">
+                        <h3 class="card__title">Široka interesovanja</h3>
+                        <p class="card__text">Interes za tehnologiju, knjige i teme koje podstiču kritičko razmišljanje
+    i lični razvoj.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer__inner">
+            <p class="footer__copy">
+                © <span class="year">2025</span> Tarik Zekovic. Sva prava zadržana.
+            </p>
+
+            <ul class="social" aria-label="Društvene mreže">
+                <!-- Simbolički linkovi -->
+                <li><a class="social__link" href="https://github.com/tzekovic">GH</a></li>
+                <li><a class="social__link" href="https://www.linkedin.com/in/tarik-zekovic-6a6594280/">IN</a></li>
+                <li>
+                    <a class="social__link" href="https://www.instagram.com/tzekovic/">IG</a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>
